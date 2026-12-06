@@ -8,7 +8,7 @@ All examples use open, public data only.
 
 | Example | What it shows | Data |
 |---|---|---|
-| Coming soon | | |
+| [85°E Ridge potential fields](01-85E-ridge-potential-fields) | Bouguer anomaly with prism terrain correction, regional–residual separation, tilt angle and magnetic total gradient amplitude across a buried aseismic ridge | IGPP free-air v33, EMAG2 v3, SRTM15+ |
 
 ## Data sources
 - ETOPO global relief (NOAA)

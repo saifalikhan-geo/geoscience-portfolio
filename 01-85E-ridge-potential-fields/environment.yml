@@ -1,0 +1,15 @@
+name: geo-portfolio
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pygmt>=0.13
+  - harmonica>=0.7
+  - verde>=1.8
+  - xrft
+  - pyproj
+  - xarray
+  - netcdf4
+  - scipy
+  - matplotlib
+  - jupyterlab
